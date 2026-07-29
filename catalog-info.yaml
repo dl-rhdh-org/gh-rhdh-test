@@ -6,6 +6,8 @@ metadata:
   annotations:
     github.com/project-slug: dl-rhdh-org/gh-rhdh-test
     backstage.io/source-location: url:https://github.com/dl-rhdh-org/gh-rhdh-test
+    jira/project-key: PARASOL
+    quay.io/repository-slug: parasol/parasol-insurance
   tags:
     - parasol
     - github-actions
@@ -20,5 +22,5 @@ metadata:
 spec:
   type: service
   lifecycle: experimental
-  owner: guests
+  owner: devteam1
   system: parasol-insurance
