@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gh-rhdh-test
+  description: Parasol Insurance demo app (GitHub + Actions showcase)
+  annotations:
+    github.com/project-slug: dl-rhdh-org/gh-rhdh-test
+    backstage.io/source-location: url:https://github.com/dl-rhdh-org/gh-rhdh-test
+  tags:
+    - parasol
+    - github-actions
+    - demo
+  links:
+    - url: https://github.com/dl-rhdh-org/gh-rhdh-test
+      title: GitHub Repository
+      icon: github
+    - url: https://github.com/dl-rhdh-org/gh-rhdh-test/actions
+      title: GitHub Actions
+      icon: github
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests
+  system: parasol-insurance
